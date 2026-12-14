@@ -1,5 +1,6 @@
 {
-  "editor.formatOnSave": false,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
   "files.autoSave": "afterDelay",
   "files.trimTrailingWhitespace": false,
   "workbench.externalBrowser": "chrome",
@@ -9,7 +10,7 @@
   },
   "workbench.editor.limit.value": 8,
   "screencastMode.mouseIndicatorSize": 24,
-  "eslint.format.enable": true,
+  "eslint.format.enable": false,
   "eslint.lintTask.enable": true,
   "terminal.integrated.bellDuration": 1000,
   "terminal.integrated.fontSize": 13
