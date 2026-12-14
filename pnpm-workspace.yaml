@@ -1,0 +1,12 @@
+# pnpm settings for this project (it is a single package, not a monorepo).
+
+# pnpm only runs a dependency's install scripts when it is approved here.
+allowBuilds:
+  # Vite needs esbuild; its script checks the native binary.
+  esbuild: true
+  # Only reads FIREBASE_WEBAPP_CONFIG for Firebase App Hosting. This app uses VITE_FIREBASE_* variables.
+  '@firebase/util': false
+  # Only compiles from source when asked to; the prebuilt binary is used.
+  '@parcel/watcher': false
+  # Checks for protobufjs command-line tools, which this app doesn't use.
+  protobufjs: false
