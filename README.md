@@ -15,7 +15,7 @@ A React app for saving and reviewing restaurant visits.
 
 ## Prerequisites
 
-- **Node.js 22** — the version is pinned in `.nvmrc`, so `nvm use` picks it up.
+- **Node.js 24** — the version is pinned in `.nvmrc` (CI reads it too), so `nvm use` picks it up.
 - **pnpm 12** — see [pnpm.io/installation](https://pnpm.io/installation), for example:
 
   ```bash
